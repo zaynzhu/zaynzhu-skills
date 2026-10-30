@@ -57,6 +57,6 @@
 - **新增/删除 skill 时，README.md 技能索引表和本文件清单必须同步**
 - **所有 skill 的 scripts 中涉及外部 API 调用必须做频率限制**，间隔不低于 2 秒
 - **SKILL.md 控制在 500 行以内**，复杂逻辑拆到 references 或 agents
-- **发布 = 将 skill 目录复制到目标项目的 `.claude/skills/` 或 `.codex/skills/`（取决于目标平台）**
+- **发布 = 将 skill 目录复制到目标平台的技能目录：Claude Code / Codex 项目为 `.claude/skills/` 或 `.codex/skills/`（取决于目标平台），WorkBuddy 桌面端为 `~/.workbuddy/skills/`（机器上国内版 `~/.workbuddy` 与国际版 `~/.workbuddy-ai` 并存时，默认装国内版）**
 - **SKILL.md 与使用文档的条文示例必须用通用等价物，不写单次会话或真实项目案例（发布物在 GitHub 公开）；发现疑似残留先报告用户裁决再改**
 - **新增或合并其他机器/会话推入的 skill 后，必须按 A/B 标准补一轮发布物审计（A 真实项目/公司/私人内容，B 机器专属路径），发现即报告、用户裁决后才改**

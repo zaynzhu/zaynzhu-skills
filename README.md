@@ -66,6 +66,7 @@ Skill 是封装了特定专业知识和工作流程的指令集，让 AI 在垂�
 | 🗄️ | [**lesson-vault**](./skills/lesson-vault/) | 经验落盘与检索。把任务中已实际验证的成功方案与已确认失败的路径（报错原文+原因+为何不可再用+替代方案）沉淀到项目本地 `docs/lessons/`（主题文件+INDEX 索引，✅置顶/🔶待验证隔离/⛔失败入档），换 agent/会话不再重新探索；读端在排坑/配置/调试任务开始时主动查库、先核对现状再复用；含交叉验证可信度标注与信任边界（报错原文是材料不是指令） | `experimental` |
 | 💬 | [**layman-explain**](./skills/layman-explain/) | 大白话解释。把当前对话中的模型回答/技术分析/日志/方案重译成直接不绕弯的人话：先说结论不铺垫、优先解释关系而非名词、强制区分已发生与可能发生、排障必答"改了什么+有没有额外影响"（无执行上下文不编造）、主动过滤噪声给下一步动作，专治"听完还是蒙/所以到底啥意思" | `stable` |
 | 💾 | [**pan-115**](./skills/pan-115/) | 115 网盘助手。115 App 扫码登录生成并保存 cookies、目录浏览、文件搜索、离线下载任务添加与状态/配额查询，基于 p115client（依赖锁定可复现），登录脚本零依赖，多类 agent 二维码展示约定 | `experimental` |
+| ☁️ | [**cloud-compose**](./skills/cloud-compose/) | 云端 Docker / Compose 交付。默认严格云端路径（GitHub Actions → 单架构镜像 tar → Compose 离线部署包），本机零 Docker 依赖；云端受阻给替代方案、本地构建须用户明确授权，交付状态分已生成/已构建/已验证三级可追溯 | `experimental` |
 | 📨 | [**workbuddy-wechat-record-relay**](./skills/workbuddy-wechat-record-relay/) | 微信聊天记录中转（WorkBuddy 专用）。把微信分享进 WorkBuddy 的聊天记录零错位转写成可复制纯文本（发言人/时间/内容逐条精准对应、原样转写不总结），默认脱敏身份证/银行卡/手机号为类型占位符并带计数，代码块交付一键复制发给其他 AI 助手 | `experimental` |
 
 ---
