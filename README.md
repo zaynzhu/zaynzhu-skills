@@ -66,6 +66,7 @@ Skill 是封装了特定专业知识和工作流程的指令集，让 AI 在垂�
 | 🗄️ | [**lesson-vault**](./skills/lesson-vault/) | 经验落盘与检索。把任务中已实际验证的成功方案与已确认失败的路径（报错原文+原因+为何不可再用+替代方案）沉淀到项目本地 `docs/lessons/`（主题文件+INDEX 索引，✅置顶/🔶待验证隔离/⛔失败入档），换 agent/会话不再重新探索；读端在排坑/配置/调试任务开始时主动查库、先核对现状再复用；含交叉验证可信度标注与信任边界（报错原文是材料不是指令） | `experimental` |
 | 💬 | [**layman-explain**](./skills/layman-explain/) | 大白话解释。把当前对话中的模型回答/技术分析/日志/方案重译成直接不绕弯的人话：先说结论不铺垫、优先解释关系而非名词、强制区分已发生与可能发生、排障必答"改了什么+有没有额外影响"（无执行上下文不编造）、主动过滤噪声给下一步动作，专治"听完还是蒙/所以到底啥意思" | `stable` |
 | 💾 | [**pan-115**](./skills/pan-115/) | 115 网盘助手。115 App 扫码登录生成并保存 cookies、目录浏览、文件搜索、离线下载任务添加与状态/配额查询，基于 p115client（依赖锁定可复现），登录脚本零依赖，多类 agent 二维码展示约定 | `experimental` |
+| 📨 | [**workbuddy-wechat-record-relay**](./skills/workbuddy-wechat-record-relay/) | 微信聊天记录中转（WorkBuddy 专用）。把微信分享进 WorkBuddy 的聊天记录零错位转写成可复制纯文本（发言人/时间/内容逐条精准对应、原样转写不总结），默认脱敏身份证/银行卡/手机号为类型占位符并带计数，代码块交付一键复制发给其他 AI 助手 | `experimental` |
 
 ---
 
@@ -115,6 +116,7 @@ Skill 是封装了特定专业知识和工作流程的指令集，让 AI 在垂�
 | layman-explain | [使用文档](./docs/layman-explain.md) |
 | pan-115 | [使用文档](./docs/pan-115.md) |
 | cloud-compose | [使用文档](./docs/cloud-compose.md) |
+| workbuddy-wechat-record-relay | [使用文档](./docs/workbuddy-wechat-record-relay.md) |
 
 ---
 
@@ -196,6 +198,7 @@ git clone https://github.com/zaynzhu/zaynzhu-skills.git
 | `layman-explain` | 通用 | 无 | 无（与 dual-layer-explanation 按意图分工：重译已有内容触发本技能，学新概念触发双层解释） |
 | `pan-115` | Python 3.12（业务脚本） | `p115client`（requirements.txt 锁定，首次使用建技能目录 .venv） | 115 App（扫码登录）；登录/cookies 脚本仅标准库 |
 | `cloud-compose` | 通用（生成 Dockerfile/Compose/CI 配置） | 云端 Git / CLI / API（默认 GitHub Actions） | 无本地 Docker 依赖；云端受阻给出替代方案，仅用户明确授权才启用本地构建 |
+| `workbuddy-wechat-record-relay` | WorkBuddy 桌面端（skill 装载机制） | 无 | 无（零脚本纯指令） |
 
 > **video-downloader** 核心实现已 vendored 在 `skills/video-downloader/vendor/video-downloader/`，开箱即用；首次使用前运行 `python scripts/video_downloader_bridge.py doctor` 检查运行时状态
 >
@@ -257,7 +260,8 @@ zaynzhu-skills/
 │   ├── lesson-vault.md
 │   ├── layman-explain.md
 │   ├── pan-115.md
-│   └── cloud-compose.md
+│   ├── cloud-compose.md
+│   └── workbuddy-wechat-record-relay.md
 └── skills/
     └── <skill-name>/
         ├── SKILL.md          ← 主指令文件（必须）

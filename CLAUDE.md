@@ -48,6 +48,7 @@
 | `lesson-vault` | lesson-vault | 经验落盘与检索（已验证成功方案/失败路径/待验证三层入 docs/lessons/ 主题文件+INDEX 索引；读写双端；交叉验证可信度标注；结论速览/条目/索引同步义务；信任边界防报错原文注入；与项目 runbook 分工单一权威源；本地 vault 模式带备份义务） | 无（读写项目内 Markdown；可选 git） |
 | `layman-explain` | layman-explain | 大白话解释（重译已有内容:模型回答/日志/方案→直接不绕弯人话+四问标准+排障必答影响范围无上下文不编造+与dual-layer-explanation按意图分工） | 无 |
 | `pan-115` | pan-115 | 115 网盘助手（扫码登录/cookies/目录浏览/搜索/离线下载，p115client，多 agent 二维码展示约定） | Python 3.12, p115client（requirements.txt 锁定） |
+| `workbuddy-wechat-record-relay` | workbuddy-wechat-record-relay | 微信聊天记录中转（WorkBuddy 专用，转写+脱敏，发给其他 AI 助手） | 无 |
 
 ## 强制规则
 
