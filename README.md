@@ -7,7 +7,7 @@
 [![GitHub Stars](https://img.shields.io/github/stars/zaynzhu/zaynzhu-skills?style=flat&logo=github&color=yellow&label=Stars)](https://github.com/zaynzhu/zaynzhu-skills/stargazers)
 [![GitHub Forks](https://img.shields.io/github/forks/zaynzhu/zaynzhu-skills?style=flat&logo=github&color=purple&label=Forks)](https://github.com/zaynzhu/zaynzhu-skills/network)
 [![Last Commit](https://img.shields.io/github/last-commit/zaynzhu/zaynzhu-skills?logo=github&label=Last%20Commit)](https://github.com/zaynzhu/zaynzhu-skills/commits/master)
-[![Skills](https://img.shields.io/badge/Skills-40-6366f1?style=flat&logo=sparkles&logoColor=white)](./skills/)
+[![Skills](https://img.shields.io/badge/Skills-42-6366f1?style=flat&logo=sparkles&logoColor=white)](./skills/)
 [![Platforms](https://img.shields.io/badge/Platforms-Claude%20Code%20%7C%20Codex%20CLI%20%7C%20OpenCode-3775A9?style=flat&logo=clio&logoColor=white)](./)
 [![Python](https://img.shields.io/badge/Python-3.8+-blue?style=flat&logo=python&logoColor=white)](https://www.python.org/)
 [![Bash](https://img.shields.io/badge/Bash-4.0+-4EAA25?style=flat&logo=gnubash&logoColor=white)](https://www.gnu.org/software/bash/)
@@ -26,7 +26,6 @@ Skill 是封装了特定专业知识和工作流程的指令集，让 AI 在垂�
 
 | &nbsp; | 技能 | 简介 | 状态 |
 |:------:|------|------|:----:|
-| 🐳 | [**cloud-compose**](./skills/cloud-compose/) | 为不同项目生成 Dockerfile、Compose 与云端构建链路，默认交付离线镜像 tar、校验文件和部署说明；严格云端执行，受阻时给出替代方案，本地须明确授权 | `experimental` |
 | 🛠️ | [**enhanced-skill-creator**](./skills/enhanced-skill-creator/) | Skill 全生命周期工作流。覆盖需求、自审、正常/边界/对抗评测及交付，内置 5 类模板；自动化辅助脚本未随仓库提供，见[使用说明](./docs/enhanced-skill-creator.md) | `stable` |
 | 🧹 | [**enhanced-neat-freak**](./skills/enhanced-neat-freak/) | 知识库收尾、文档同步和交接清理工具。强制尺寸体检与记忆全量逐条时效审查，结合证据账本和反膨胀规则同步项目知识，并保持同作用域 CLAUDE/AGENTS 内容一致 | `stable` |
 | 🧠 | [**problem-solving**](./skills/problem-solving/) | 明确调用的攻坚与执行设计。自主研究与核心验证，给出有依据的分阶段路线、投入边界和偏差交回条件，不绑定模型 | `experimental` |
@@ -119,6 +118,7 @@ Skill 是封装了特定专业知识和工作流程的指令集，让 AI 在垂�
 | pan-115 | [使用文档](./docs/pan-115.md) |
 | cloud-compose | [使用文档](./docs/cloud-compose.md) |
 | workbuddy-wechat-record-relay | [使用文档](./docs/workbuddy-wechat-record-relay.md) |
+| browser-bridge | [真源仓库](https://github.com/zaynzhu/zaynzhu-browser-extensions) |
 
 ---
 
@@ -201,6 +201,7 @@ git clone https://github.com/zaynzhu/zaynzhu-skills.git
 | `pan-115` | Python 3.12（业务脚本） | `p115client`（requirements.txt 锁定，首次使用建技能目录 .venv） | 115 App（扫码登录）；登录/cookies 脚本仅标准库 |
 | `cloud-compose` | 通用（生成 Dockerfile/Compose/CI 配置） | 云端 Git / CLI / API（默认 GitHub Actions） | 无本地 Docker 依赖；云端受阻给出替代方案，仅用户明确授权才启用本地构建 |
 | `workbuddy-wechat-record-relay` | WorkBuddy 桌面端（skill 装载机制） | 无 | 无（零脚本纯指令） |
+| `browser-bridge` | Node.js 22+（CLI/daemon，按真源仓库安装） | Chrome 扩展 + 本地 daemon（见[真源仓库](https://github.com/zaynzhu/zaynzhu-browser-extensions)） | 无 |
 
 > **video-downloader** 核心实现已 vendored 在 `skills/video-downloader/vendor/video-downloader/`，开箱即用；首次使用前运行 `python scripts/video_downloader_bridge.py doctor` 检查运行时状态
 >
@@ -235,6 +236,7 @@ zaynzhu-skills/
 │   ├── skill-protector.md
 │   ├── ideastorming.md
 │   ├── m3u8-downloader.md
+│   ├── bt-search.md
 │   ├── mmy.md
 │   ├── model-debate.md
 │   ├── model-router.md
