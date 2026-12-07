@@ -49,6 +49,7 @@
 | `layman-explain` | layman-explain | 大白话解释（重译已有内容:模型回答/日志/方案→直接不绕弯人话+四问标准+排障必答影响范围无上下文不编造+与dual-layer-explanation按意图分工） | 无 |
 | `pan-115` | pan-115 | 115 网盘助手（扫码登录/cookies/目录浏览/搜索/离线下载，p115client，多 agent 二维码展示约定） | Python 3.12, p115client（requirements.txt 锁定） |
 | `workbuddy-wechat-record-relay` | workbuddy-wechat-record-relay | 微信聊天记录中转（WorkBuddy 专用，转写+脱敏，发给其他 AI 助手） | 无 |
+| `browser-bridge` | browser-bridge | 真实浏览器控制（导航/点击/填表/截图/网络/CDP/PDF，Chrome 扩展 + 本地 daemon + CLI，HMAC 配对） | Chrome 扩展 + Node.js 22+；本目录仅分发 SKILL.md，真源见 zaynzhu-browser-extensions |
 
 ## 强制规则
 

@@ -7,7 +7,7 @@
 [![GitHub Stars](https://img.shields.io/github/stars/zaynzhu/zaynzhu-skills?style=flat&logo=github&color=yellow&label=Stars)](https://github.com/zaynzhu/zaynzhu-skills/stargazers)
 [![GitHub Forks](https://img.shields.io/github/forks/zaynzhu/zaynzhu-skills?style=flat&logo=github&color=purple&label=Forks)](https://github.com/zaynzhu/zaynzhu-skills/network)
 [![Last Commit](https://img.shields.io/github/last-commit/zaynzhu/zaynzhu-skills?logo=github&label=Last%20Commit)](https://github.com/zaynzhu/zaynzhu-skills/commits/master)
-[![Skills](https://img.shields.io/badge/Skills-39-6366f1?style=flat&logo=sparkles&logoColor=white)](./skills/)
+[![Skills](https://img.shields.io/badge/Skills-40-6366f1?style=flat&logo=sparkles&logoColor=white)](./skills/)
 [![Platforms](https://img.shields.io/badge/Platforms-Claude%20Code%20%7C%20Codex%20CLI%20%7C%20OpenCode-3775A9?style=flat&logo=clio&logoColor=white)](./)
 [![Python](https://img.shields.io/badge/Python-3.8+-blue?style=flat&logo=python&logoColor=white)](https://www.python.org/)
 [![Bash](https://img.shields.io/badge/Bash-4.0+-4EAA25?style=flat&logo=gnubash&logoColor=white)](https://www.gnu.org/software/bash/)
@@ -68,6 +68,7 @@ Skill 是封装了特定专业知识和工作流程的指令集，让 AI 在垂�
 | 💾 | [**pan-115**](./skills/pan-115/) | 115 网盘助手。115 App 扫码登录生成并保存 cookies、目录浏览、文件搜索、离线下载任务添加与状态/配额查询，基于 p115client（依赖锁定可复现），登录脚本零依赖，多类 agent 二维码展示约定 | `experimental` |
 | ☁️ | [**cloud-compose**](./skills/cloud-compose/) | 云端 Docker / Compose 交付。默认严格云端路径（GitHub Actions → 单架构镜像 tar → Compose 离线部署包），本机零 Docker 依赖；云端受阻给替代方案、本地构建须用户明确授权，交付状态分已生成/已构建/已验证三级可追溯 | `experimental` |
 | 📨 | [**workbuddy-wechat-record-relay**](./skills/workbuddy-wechat-record-relay/) | 微信聊天记录中转（WorkBuddy 专用）。把微信分享进 WorkBuddy 的聊天记录零错位转写成可复制纯文本（发言人/时间/内容逐条精准对应、原样转写不总结），默认脱敏身份证/银行卡/手机号为类型占位符并带计数，代码块交付一键复制发给其他 AI 助手 | `experimental` |
+| 🌉 | [**browser-bridge**](./skills/browser-bridge/) | 本地 AI 控制真实浏览器的桥接技能。通过 Chrome 扩展 + 本地 daemon + CLI 操作用户真实登录态：导航、点击、填表、截图、网络抓包、CDP、PDF，含 HMAC 配对认证。本目录仅分发 SKILL.md，扩展与 daemon 见[真源仓库](https://github.com/zaynzhu/zaynzhu-browser-extensions) | `experimental` |
 
 ---
 
